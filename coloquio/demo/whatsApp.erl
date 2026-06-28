@@ -14,8 +14,8 @@ recibe(Acum) ->
             recibe(Acum + 1); 
             
         actualizar -> 
-            io:format("Me he actualizado!!!~n"), 
-            whatsApp:version_nueva(Acum)            
+            io:format("Me he actualizado!!!~n")
+            %whatsApp:version_nueva(Acum)            
     end. 
 
 envio(Destinatario, Texto) -> 

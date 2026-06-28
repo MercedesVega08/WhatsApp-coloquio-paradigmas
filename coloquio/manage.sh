@@ -58,7 +58,7 @@ managepro(){
         echo "# Comandos rápidos de manage.sh" >> "$CONFIG_FILE"
         
         
-        echo "alias terminal='$RUTA_ABSOLUTA'" >> "$CONFIG_FILE"
+        echo "alias terminal='$RUTA_ABSOLUTA terminal'" >> "$CONFIG_FILE"
 
         echo -e "${VERDE}¡Instalación exitosa!${RESET}"
         echo -e "${AZUL}Ahora debes reiniciar la terminal o ejecutar: source $CONFIG_FILE${RESET}"
